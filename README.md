@@ -1,20 +1,31 @@
 # Hi there! 😄
 
 ## Introduction
-My name is Katelyn Farrell and I am a student at the University of Notre Dame studying ACMS with a Biology Concentration and a minor in Data Science. I’m interested in using computation and data to better understand biological systems and solve problems in healthcare.
+
+My name is Katelyn Farrell, and I am a student at the University of Notre Dame (Class of 2028). I am majoring in Applied and Computational Mathematics and Statistics (ACMS) with a concentration in Biology and a minor in Data Science. I am also an iTREDS Scholar, particularly interested in using mathematics, computation, and data science to better understand biological systems and solve problems in healthcare.
 
 ## Current Projects
-- Data Science Portfolio: [Farrell-Data-Science-Portfolio-Fall2026](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio)
 
 ![Learning Python](https://img.shields.io/badge/Learning-Python-blue)
 ![Data Science](https://img.shields.io/badge/Data%20Science-Student-green)
 
-## Skills
-- Currently taking Introduction to Data Science
-- Learning Python, pandas, and data visualization
+### Data Science Portfolio
+
+My Fall 2026 Data Science Portfolio showcases the projects I completed throughout Introduction to Data Science. These projects demonstrate my experience with data cleaning, data visualization, interactive app development, and machine learning.
+
+- Data Science Portfolio: [Farrell-Data-Science-Portfolio-Fall2026](https://github.com/kfarrel9/Farrell-Data-Science-Portfolio)
+
+## Technical Skills
+
+- **Programming Languages:** Python, R
+- **Data Analysis:** pandas, NumPy, data cleaning, and data preprocessing
+- **Data Visualization:** Matplotlib and Streamlit
+- **Statistical Modeling:** Linear regression, logistic regression, and model evaluation
+- **Machine Learning:** Supervised and unsupervised learning, decision trees, K-means clustering, hierarchical clustering, and PCA
+- **Development Tools:** GitHub, VS Code, Jupyter Notebook, and Google Colab
 
 ## Goals
-- By the end of the semester, I hope to become more comfortable using Python for data analysis and visualization, learn how to clean and interpret real-world datasets, build confidence using GitHub and VS Code, and better understand how data can be used to answer meaningful questions and communicate insights clearly.
+I hope to continue developing my programming, statistical modeling, and machine learning skills. I am particularly interested in gaining hands-on research experience and applying what I learn in the classroom to real-world problems in medicine and the life sciences.
 
 ## Contact Links
 - How to reach me: kfarrel9@nd.edu
